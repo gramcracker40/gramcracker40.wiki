@@ -2,7 +2,8 @@ Hello! This is my wiki on the various points and definitions of OOP (Object Orie
 
 Abstraction - Formal Definition: Abstraction is the concept of object-oriented programming that “shows” only essential attributes and “hides” unnecessary 
                 information. The main purpose of abstraction is hiding the unnecessary details from the users.
-              My Definition: Abstraction is the concept of displaying what the user needs to know to be able to operate the class, and keeping the rest 
+              
+My Definition: Abstraction is the concept of displaying what the user needs to know to be able to operate the class, and keeping the rest 
                 internal to the class. 
 
 Encapsulation - Formal: Encapsulation is one of the fundamentals of OOP (object-oriented programming). It refers to the bundling of data with the methods 
