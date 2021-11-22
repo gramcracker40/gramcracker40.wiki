@@ -1,3 +1,6 @@
+Garrett Mathers
+2143 OOP
+
 # OOP Concepts and Definitions (Primer)
 Hello! This is my wiki on the various points and definitions of OOP (Object Oriented Programming) in C++. I will give the formal, "technical" definitions first and then will offer a more simplistic definition afterwards that I hope will give a more basic, easier to understand approach. After each bolded definition will be an image to give a viewpoint of the concept. I will also link any article I use for the definitions below to provide more info. Enjoy!
 
