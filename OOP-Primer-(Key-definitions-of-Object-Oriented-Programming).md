@@ -1,5 +1,5 @@
 # OOP Concepts and Definitions (Primer)
-Hello! This is my wiki on the various points and definitions of OOP (Object Oriented Programming). I will give the formal, "technical" definitions first and then will offer a more simplistic definition afterwards that I hope will give a more basic, easier to understand approach. I will also link any article I use for the definitions below to provide more info. Enjoy!
+Hello! This is my wiki on the various points and definitions of OOP (Object Oriented Programming) in C++. I will give the formal, "technical" definitions first and then will offer a more simplistic definition afterwards that I hope will give a more basic, easier to understand approach. After each bolded definition will be an image to give a viewpoint of the concept. I will also link any article I use for the definitions below to provide more info. Enjoy!
 
 ### **Abstraction** 
 - Formal Definition: Abstraction is the concept of object-oriented programming that “shows” only essential attributes and “hides” unnecessary information. The main purpose of abstraction is hiding the unnecessary details from the users.             
